@@ -1,0 +1,1 @@
+Higher level approach of mule-lint can be found on the [website](https://mule-lint.github.io/).
