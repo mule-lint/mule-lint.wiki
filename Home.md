@@ -1,1 +1,3 @@
-Welcome to the mule-lint wiki!
+These github wiki pages are intended for a technical explanation of the mule-lint project.
+
+For a higher level overview, please refer to the [website](https://mule-lint.github.io).
