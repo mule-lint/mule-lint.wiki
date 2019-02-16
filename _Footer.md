@@ -1,1 +1,1 @@
-Created by Nuisto | Higher level view can be found on the [Website](https://mule-lint.github.io/).
+Created by Nuisto | [Website](https://mule-lint.github.io/)
