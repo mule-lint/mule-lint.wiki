@@ -1,5 +1,3 @@
-# Mule Lint's Handling of Camel and Pascal Case
-
 Checking and handling of case is some what a difficult problem. When mule-lint started out as a small hobby project, this was the first and most often requested feature. I stayed away from it due to its complexity and time I was scared it would take me to incorporate a good enough feature into mule-lint. We do have basic support for camel casing, but with some decent guard rails to help the project out. As I get more feedback and information on how this is used or needed, then further refinement will definitely take place.
 
 The difficulty in checking for correct casing has [been answered](https://stackoverflow.com/questions/2632757/check-for-naming-convention-in-java) by some. As issues/problems are discovered with the current simplistic approach, then we can address and find better, already built, solutions for this problem space.
