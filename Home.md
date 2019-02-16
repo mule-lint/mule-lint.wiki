@@ -2,7 +2,7 @@ These github wiki pages are intended for a technical explanation of the mule-lin
 
 For a higher level overview, please refer to the [website](https://mule-lint.github.io).
 
-* Handling-of-Camel-and-Pascal-Case.md
-* Rules-DSL.md
+* Handling-of-Camel-and-Pascal-Case
+* Rules-DSL
 
 * FAQ
