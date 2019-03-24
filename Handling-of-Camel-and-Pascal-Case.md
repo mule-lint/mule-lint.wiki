@@ -22,9 +22,11 @@ The following are some examples of what you can expect to fail:
 * product-low
 * product_slow
 
+TODO Updated with dash-case examples.
 
 ## False Positive or False Negative?
 
 We tried to keep in mind the impacts of hits being a false negative or missing as a false positive. We believe we would rather catch ones that are known to be wrong, rather than the analysis being wrong itself (false negative).
 As the community weighs in on this topic, we could change our approach, but this is our current stance.
+
 
